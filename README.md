@@ -1,6 +1,8 @@
-# Три работы
+# Лабораторные работы
 
-Сделано просто, под студенческую сдачу.
+Репозиторий: https://github.com/abakarovy/delete2
+
+![Lint & Static Analysis](https://github.com/abakarovy/delete2/actions/workflows/lint.yml/badge.svg)
 
 ## Lab 7. Статический анализ и линтеры
 
@@ -12,7 +14,9 @@
 
 ```bash
 cd lab7-lint
+python -m venv .venv
 source .venv/bin/activate
+pip install -r requirements.txt
 ruff check .
 ruff format --check .
 mypy src
@@ -28,17 +32,9 @@ pytest -q
 
 ```bash
 cd lab8-docs
+python -m venv .venv
 source .venv/bin/activate
+pip install -r requirements.txt
 python -m src.cli --weight 2.5 --distance 15 --express
 mkdocs serve
 ```
-
-## ПЗ. Архитектура
-
-Папка: `pz-architecture/`
-
-Система та же, что в IDEF0: бронирование переговорных. Отчёт: `Отчет_архитектура_бронирование.docx`.
-
-## GitHub
-
-Все три работы лежат в одном репозитории: https://github.com/abakarovy/delete2

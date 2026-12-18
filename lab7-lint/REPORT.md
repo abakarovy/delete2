@@ -154,17 +154,12 @@ strict = true
 
 ## 7. CI
 
-Workflow `.github/workflows/lint.yml` запускает ruff, format, mypy, bandit и pytest.
+Workflow `.github/workflows/lint.yml` в корне репозитория запускает ruff, format, mypy, bandit и pytest для папки `lab7-lint`.
 
-Репозиторий выложен: https://github.com/abakarovy/delete2
+Репозиторий: https://github.com/abakarovy/delete2  
+Прогоны: https://github.com/abakarovy/delete2/actions
 
-Workflow лежит в `lab7-lint/.github/workflows/lint.yml`. GitHub Actions смотрит workflow только из корня репозитория, поэтому для этой общей выкладки CI lab 7 сам не стартует. Локально все команды проверки проходят.
-
-Как показать красный и зелёный CI, если понадобится отдельный репозиторий:
-
-1. Добавить в любой файл `import sys` без использования.
-2. Запушить и дождаться красного статуса.
-3. Удалить импорт, запушить снова и дождаться зелёного.
+Сначала пайплайн зелёный. Потом в код специально добавляется неиспользуемый импорт, сборка становится красной. После удаления импорта сборка снова зелёная. Скриншоты лежат в `lab7-lint/reports/`.
 
 ## 8. Выводы
 

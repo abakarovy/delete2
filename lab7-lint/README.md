@@ -1,6 +1,8 @@
 # Lint Lab: статический анализ и линтеры
 
-Starter-репозиторий для лабораторной работы по статическому анализу и линтерам.
+![Lint & Static Analysis](https://github.com/abakarovy/delete2/actions/workflows/lint.yml/badge.svg)
+
+Репозиторий: https://github.com/abakarovy/delete2
 
 ## Что внутри
 
