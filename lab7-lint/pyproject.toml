@@ -1,0 +1,30 @@
+[project]
+name = "lint-lab"
+version = "0.1.0"
+description = "Lab: static analysis and linters"
+requires-python = ">=3.10"
+
+[tool.ruff]
+line-length = 88
+target-version = "py310"
+
+[tool.ruff.lint]
+# Базовый набор из starter плюс PL (pylint) и RUF (правила самого ruff).
+select = ["E", "F", "W", "I", "B", "UP", "S", "SIM", "C4", "RET", "PL", "RUF"]
+ignore = []
+
+[tool.ruff.lint.per-file-ignores]
+# Файл тестов целиком: assert здесь нужен pytest, правило S101 к тестам не относится.
+"tests/*" = ["S101"]
+
+[tool.mypy]
+python_version = "3.10"
+strict = false
+warn_unused_ignores = true
+warn_redundant_casts = true
+ignore_missing_imports = true
+
+# Строгий режим только для исходников.
+[[tool.mypy.overrides]]
+module = ["src", "src.*"]
+strict = true

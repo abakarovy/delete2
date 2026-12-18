@@ -1,0 +1,28 @@
+src/__init__.py:1:50: W292 [*] No newline at end of file
+src/legacy_module.py:6:1: I001 [*] Import block is un-sorted or un-formatted
+src/legacy_module.py:7:8: F401 [*] `sys` imported but unused
+src/legacy_module.py:11:20: F401 [*] `typing.Optional` imported but unused
+src/legacy_module.py:14:18: S105 Possible hardcoded password assigned to: "ADMIN_PASSWORD"
+src/legacy_module.py:17:49: B006 Do not use mutable data structures for argument defaults
+src/legacy_module.py:19:17: E711 Comparison to `None` should be `cond is None`
+src/legacy_module.py:25:12: RET504 Unnecessary assignment to `result` before `return` statement
+src/legacy_module.py:32:16: RET504 Unnecessary assignment to `data` before `return` statement
+src/legacy_module.py:33:5: E722 Do not use bare `except`
+src/legacy_module.py:39:5: SIM103 Return the condition `password == ADMIN_PASSWORD` directly
+src/legacy_module.py:46:12: S307 Use of possibly insecure function; consider using `ast.literal_eval`
+src/legacy_module.py:50:8: E721 Use `is` and `is not` for type comparisons, or `isinstance()` for isinstance checks
+src/legacy_module.py:52:12: S324 Probable use of insecure hash functions in `hashlib`: `md5`
+src/legacy_module.py:57:15: B007 Loop control variable `dirs` not used within loop body
+src/legacy_module.py:65:12: S311 Standard pseudo-random generators are not suitable for cryptographic purposes
+src/legacy_module.py:69:5: SIM102 Use a single `if` statement instead of nested `if` statements
+src/legacy_module.py:80:5: F841 Local variable `unused` is assigned to but never used
+src/legacy_module.py:81:17: W292 [*] No newline at end of file
+tests/__init__.py:1:23: W292 [*] No newline at end of file
+tests/test_legacy_module.py.py:24:29: W292 [*] No newline at end of file
+Found 21 errors.
+[*] 7 fixable with the `--fix` option (8 hidden fixes can be enabled with the `--unsafe-fixes` option).
+Would reformat: src/__init__.py
+Would reformat: src/legacy_module.py
+Would reformat: tests/__init__.py
+Would reformat: tests/test_legacy_module.py.py
+4 files would be reformatted
