@@ -163,7 +163,9 @@ Workflow `.github/workflows/lint.yml` в корне репозитория за�
 
 Потом в `src/legacy_module.py` специально добавлен неиспользуемый `import sys`. Сборка стала красной: [прогон #2](https://github.com/abakarovy/delete2/actions/runs/50376524392).
 
-Импорт убран, сборка снова зелёная. Скриншоты: `reports/ci-green-1.png` и `reports/ci-red.png`.
+Импорт убран, сборка снова зелёная: [прогон #3](https://github.com/abakarovy/delete2/actions/runs/50378184626).
+
+Скриншоты: `reports/ci-green-1.png`, `reports/ci-red.png`, `reports/ci-green-2.png`.
 
 ## 8. Выводы
 
