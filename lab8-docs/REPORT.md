@@ -2,7 +2,7 @@
 
 **Студент:** george  
 **Система:** delivery-cli  
-**Репозиторий:** локальная папка `lab8-docs`  
+**Репозиторий:** https://github.com/abakarovy/delete2  
 **Трек:** B, ISO/IEC/IEEE + docs-as-code
 
 ## 1. Что делает система

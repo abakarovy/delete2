@@ -41,4 +41,4 @@ mkdocs serve
 
 ## GitHub
 
-Публичные репозитории и скриншоты CI для lab 7 сейчас не выложены: токен GitHub на этом компьютере недействителен. После `gh auth login` можно запушить `lab7-lint` и `lab8-docs`.
+Все три работы лежат в одном репозитории: https://github.com/abakarovy/delete2
