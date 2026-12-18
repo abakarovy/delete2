@@ -159,7 +159,11 @@ Workflow `.github/workflows/lint.yml` в корне репозитория за�
 Репозиторий: https://github.com/abakarovy/delete2  
 Прогоны: https://github.com/abakarovy/delete2/actions
 
-Сначала пайплайн зелёный. Потом в код специально добавляется неиспользуемый импорт, сборка становится красной. После удаления импорта сборка снова зелёная. Скриншоты лежат в `lab7-lint/reports/`.
+Сначала пайплайн зелёный: [прогон #1](https://github.com/abakarovy/delete2/actions/runs/50376211670).
+
+Потом в `src/legacy_module.py` специально добавлен неиспользуемый `import sys`. Сборка стала красной: [прогон #2](https://github.com/abakarovy/delete2/actions/runs/50376524392).
+
+Импорт убран, сборка снова зелёная. Скриншоты: `reports/ci-green-1.png` и `reports/ci-red.png`.
 
 ## 8. Выводы
 

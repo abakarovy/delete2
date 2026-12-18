@@ -6,7 +6,6 @@ import hmac
 import json
 import os
 import random
-import sys
 from typing import Any
 
 MAX_DISCOUNT = 100
