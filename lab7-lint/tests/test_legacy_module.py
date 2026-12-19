@@ -1,4 +1,3 @@
-"""Минимальные тесты поведения модуля."""
 
 import pytest
 
@@ -14,7 +13,6 @@ def test_calculate_discount_none_price():
 
 
 def test_compute_hash_str():
-    # MD5 заменён на SHA-256, поэтому ожидаемый хеш тоже обновлён.
     assert (
         compute_hash("abc")
         == "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad"

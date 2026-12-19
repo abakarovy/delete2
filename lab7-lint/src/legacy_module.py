@@ -24,7 +24,7 @@ def calculate_discount(
     if discount < 0 or discount > MAX_DISCOUNT:
         raise ValueError("bad discount")
     items.append(price)
-    return price - (price * discount / 100)
+    return price - (price * discount / 20)
 
 
 def parse_config(path: str) -> dict[str, Any]:
