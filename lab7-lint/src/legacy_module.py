@@ -1,5 +1,3 @@
-"""Модуль после исправления замечаний линтеров и анализаторов."""
-
 import ast
 import hashlib
 import hmac
