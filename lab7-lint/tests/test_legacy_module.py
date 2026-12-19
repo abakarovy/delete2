@@ -1,4 +1,3 @@
-
 import pytest
 
 from src.legacy_module import calculate_discount, compute_hash, process
